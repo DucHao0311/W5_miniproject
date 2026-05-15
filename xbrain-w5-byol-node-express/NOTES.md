@@ -1,5 +1,7 @@
 # NOTES — BYOL Node.js + Express on Lambda
 
+Link URL: https://94mu3dw8da.execute-api.us-west-2.amazonaws.com/
+
 ## Strategy chosen: A — `serverless-http`
 
 ### What was changed
